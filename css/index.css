@@ -1,180 +1,183 @@
 h1#gta {
-    text-align: center;
+  text-align: center;
 }
 
 body {
-    background-color: rgb(126, 206, 235);
-    font-style: italic DejaVu Sans Mono, monospace;
-    margin: 0;
-    height: 100vh;
-    border: 2px solid black; 
-    border-radius: 15px; 
-    padding: 20px;
+  background-color: #20202b;
+  font-style:
+    italic DejaVu Sans Mono,
+    monospace;
+  margin: 0;
+  height: 100vh;
+  border: 2px solid black;
+  border-radius: 15px;
+  padding: 20px;
 }
 
 h1 {
-    border: 2px solid rgb(15, 14, 14);
-    font-size: 80px;
-    text-align: center;
-    margin: 3px auto;
-    width: fit-content;
-    border-radius: 15px;
-    padding: 16px;
-    color: rgb(0, 0, 0);
-    background: rgb(255, 255, 255);
-    font-family: DejaVu Sans Mono, monospace;
-    
+  border: 2px solid rgb(0, 0, 0);
+  font-size: 80px;
+  text-align: center;
+  margin: 3px auto;
+  width: fit-content;
+  border-radius: 4px;
+  padding: 16px;
+  color: rgb(0, 0, 0);
+  background: rgb(124, 112, 250);
+  font-family:
+    DejaVu Sans Mono,
+    monospace;
 }
 
 h2 {
-    font-size: 20px;
-    color: rgb(15, 14, 14);
-    text-align: center;
+  font-size: 20px;
+  color: rgb(15, 14, 14);
+  text-align: center;
 }
 
 .Links {
-    color: white;
-    border: 2px solid white;
-    display: flex;
-    width: fit-content;
-    gap: 8px;
-    margin: 10px;
-    padding: 8px 14px;
-    border-radius: 0;
-    font-weight: bold;
-    text-decoration: none;
+  color: white;
+  border: 2px solid white;
+  display: flex;
+  width: fit-content;
+  gap: 8px;
+  margin: 10px;
+  padding: 8px 14px;
+  border-radius: 0;
+  font-weight: bold;
+  text-decoration: none;
 }
 
-
 .buttons {
-    display: flex;
-    width: fit-content;
-    gap: 3px;
-    border: 2px solid rgb(197, 167, 167);
-    margin: 10px;
-    padding: 5px;
-    background: rgb(18, 177, 235);
+  display: flex;
+  width: fit-content;
+  gap: 3px;
+  border: 2px solid rgb(197, 167, 167);
+  margin: 10px;
+  padding: 5px;
+  background: rgb(18, 177, 235);
 }
 
 .buttons button {
-    color: rgb(180, 26, 26);
-    border: 2px solid rgb(18, 177, 235);
-    margin: 0;
-    padding: 6px 16px;
-    background: rgb(18, 177, 235);
-    font-size: 17px;
-    cursor: pointer;
-    font-weight: bold;
-    font-style: italic;
-    border-radius: 15px; 
-    padding: 20px;
+  color: rgb(180, 26, 26);
+  border: 2px solid rgb(18, 177, 235);
+  margin: 0;
+  padding: 6px 16px;
+  background: rgb(18, 177, 235);
+  font-size: 17px;
+  cursor: pointer;
+  font-weight: bold;
+  font-style: italic;
+  border-radius: 15px;
+  padding: 20px;
 }
 
-    .cybersecurity {
-        border: 2px solid rgb(15, 14, 14);
-        margin: 10px;
-        padding: 10px;
-        background: rgb(195, 193, 212);
-        font-size: 25px;
-        color: rgb(255, 255, 255);
-        text-align: center;
-        margin: 10px auto;
-        display: flex;
-        width: fit-content;
-        border-radius: 15px; 
-        padding: 20px;
-    }
-    .reinmagined {
-        border: 2px solid rgb(255, 0, 0);
-        margin: 10px;
-        padding: 10px;
-        background: rgb(25, 0, 255);
-        font-size: 25px;
-        color: rgb(255, 255, 255);
-        text-align: center;
-        margin: 10px auto;
-        display: flex;
-        width: fit-content;
-        border-radius: 15px; 
-        padding: 20px;
-    }
+.cybersecurity {
+  border: 2px solid rgb(15, 14, 14);
+  margin: 10px;
+  padding: 10px;
+  background: rgb(195, 193, 212);
+  font-size: 25px;
+  color: rgb(255, 255, 255);
+  text-align: center;
+  margin: 10px auto;
+  display: flex;
+  width: fit-content;
+  border-radius: 15px;
+  padding: 20px;
+}
+.reinmagined {
+  border: 2px solid rgb(255, 0, 0);
+  margin: 10px;
+  padding: 10px;
+  background: rgb(25, 0, 255);
+  font-size: 25px;
+  color: rgb(255, 255, 255);
+  text-align: center;
+  margin: 10px auto;
+  display: flex;
+  width: fit-content;
+  border-radius: 15px;
+  padding: 20px;
+}
 
 button {
-    background-color: rgb(255, 255, 255);
-    font-size: 30px;
-    color: rgb(0, 0, 0);
-
+  background-color: #39344f;
+  font-size: 30px;
+  color: rgb(0, 0, 0);
 }
 
 .signin {
-    background-color: rgb(202, 255, 141);
-    font-size: 20px;
-    color: rgb(0, 0, 0);
-
+  background-color: rgb(202, 255, 141);
+  font-size: 20px;
+  color: rgb(0, 0, 0);
 }
 .exit {
-    background-color: rgb(255, 141, 141);
-    font-size: 20px;
-    color: rgb(0, 0, 0);
-
+  background-color: rgb(255, 141, 141);
+  font-size: 20px;
+  color: rgb(0, 0, 0);
 }
 
 .Links img {
-    width: 100px;
-    margin: 10px;
-    cursor: pointer;
+  width: 100px;
+  margin: 10px;
+  cursor: pointer;
 }
 
 .Links img.fullscreen {
-    position: fixed;
-    inset: 0;
-    z-index: 1000;
-    width: 100vw;
-    height: 100vh;
-    margin: 0;
-    object-fit: contain;
-    background: rgba(0, 0, 0, 0.9);
-    cursor: zoom-out;
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  width: 100vw;
+  height: 100vh;
+  margin: 0;
+  object-fit: contain;
+  background: rgba(0, 0, 0, 0.9);
+  cursor: zoom-out;
 }
 .logo {
-    position: absolute;
-    top: 10px;
-    left: 10px;
-    width: 80px;
-    height: 80px;
-    object-fit: contain;
-    border: none;
-    margin: 0;
-    padding: 0;
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  width: 80px;
+  height: 80px;
+  object-fit: contain;
+  border: none;
+  margin: 0;
+  padding: 0;
 }
 .revieuw {
-    border: 2px solid rgb(0, 0, 0);
-    background: rgb(124, 112, 238);
-    font-size: 15px;
-    color: rgb(0, 0, 0);
-    text-align: center;
-    margin: 10px auto;
-    border-radius: 15px; 
-    padding: 20px;
-    width: 150px;
+  border: 2px solid rgb(0, 0, 0);
+  background: rgb(124, 112, 238);
+  font-size: 15px;
+  color: rgb(0, 0, 0);
+  text-align: center;
+  margin: 10px auto;
+  border-radius: 15px;
+  padding: 20px;
+  width: 150px;
 }
 .container {
-    display: flex;
-    gap: 15px;
-    justify-content: center;
+  display: flex;
+  gap: 15px;
+  justify-content: center;
 }
 .themeswitch {
-    top: 10px;
-    right: 10px;
-    padding: 10px 10px;
-    font-size: 16px;
-    cursor: pointer;
-    background-color: rgb(255, 255, 255);
-    color: rgb(0, 0, 0);
-    border: none;
-    border-radius: 5px;
+  top: 10px;
+  right: 10px;
+  padding: 10px 10px;
+  font-size: 16px;
+  cursor: pointer;
+  background-color: rgb(255, 255, 255);
+  color: rgb(0, 0, 0);
+  border: none;
+  border-radius: 5px;
 }
 .vprjir {
-    font-size: 20px;
-    text-align: center;
+  font-size: 20px;
+  text-align: center;
+}
+.Links button {
+  border-width: 1px;
+  border-color: rgb(0, 0, 10);
 }

@@ -1,120 +1,118 @@
-<!DOCTYPE html>
+<!doctype html>
 <html>
-<head>
+  <head>
     <title>Vinci Software</title>
-     <link id="theme-css" rel="stylesheet" href="css/index.css">
-    <link rel="icon" type="image/x-icon" href="images/vincisoftware.png">
-</head>
-<body>
-    <img id="site-logo" src="images/vincisoftware.png" class="logo">
-     <script src="https://keepandroidopen.org/banner.js"></script>
+    <link id="theme-css" rel="stylesheet" href="css/index.css" />
+    <link rel="icon" type="image/x-icon" href="images/vincisoftware.png" />
+  </head>
+  <body>
+    <img id="site-logo" src="images/vincisoftware.png" class="logo" />
+    <script src="https://keepandroidopen.org/banner.js"></script>
     <span id="username"></span>
     <script>
-        document.getElementById('username').textContent = localStorage.getItem('username');
+      document.getElementById("username").textContent =
+        localStorage.getItem("username");
     </script>
 
     <h1>VinciSoftware</h1>
-    <p>revolutionary software for everyone to use</p>
-  
-    <div class="Links">
-        <a href="./signin.html">
-            <button class="signin">sign in</button>
-        </a>
-        <a href="google.com">
-            <button class="exit">exit</button>
-        </a>        
-    </div>
-    <div class="theme-selector">
-    <label for="themeSelect">Theme:</label>
+    <p style="font-size: 20px; text-align: center; color: rgb(175, 100, 0)">
+      revolutionary software for everyone to use
+    </p>
 
-    <select id="themeSelect">
-        <option value="standard">Standard</option>
-        <option value="retro">Retro</option>
-        <option value="v7mode">V7 mode</option>
-    </select>
-</div>
-    <div class="Links">
-        <a href="pages/vinci_debt.html">
-            <button>vinci debt</button>
-        </a>
-        <a href="./ultragames/Ultra Games by Vinci (1).html">
-            <button>all the game's</button>
-        </a>
-        <a href="https://190kabonkel.github.io/vinci-award.github.io/">
-            <button>vinci award AI!</button>
-        </a>
-        <a href="pages/404.html">
-            <button>OS SIMULATOR</button>
-        </a>    
-        <a href="./legacy/index.html">
-            <button>legacy </button>
-        </a> 
-        <a href="./social/social.html">
-            <button>vinci social</button>
-        </a>   
-        <a href="./pages/VinciPhone.html">
-            <button>phone</button>
-        </a>
-        <a href="./vincify/fy.html">
-            <button>vincify</button>
-        </a>
-        <a href="./pages/free robux/indez.html">
-            <button>robux</button>
-        </a>
+    <div class="Options">
+      <a href="./signin.html">
+        <button class="signin">sign in</button>
+      </a>
+      <a href="google.com">
+        <button class="exit">exit</button>
+      </a>
     </div>
-       <div class="container">
-    <div class="revieuw">
+    <br />
+
+    <div class="Links">
+      <a href="pages/vinci_debt.html">
+        <button>vinci debt</button>
+      </a>
+      <a href="./ultragames/Ultra Games by Vinci (1).html">
+        <button>all the game's</button>
+      </a>
+      <a href="https://190kabonkel.github.io/vinci-award.github.io/">
+        <button>vinci award AI!</button>
+      </a>
+      <a href="pages/404.html">
+        <button>OS SIMULATOR</button>
+      </a>
+      <a href="./legacy/index.html">
+        <button>legacy</button>
+      </a>
+      <a href="./social/social.html">
+        <button>vinci social</button>
+      </a>
+      <a href="./pages/VinciPhone.html">
+        <button>phone</button>
+      </a>
+      <a href="">
+        <button>vincify</button>
+      </a>
+      <a href="./pages/free robux/indez.html">
+        <button>robux</button>
+      </a>
+    </div>
+    <div class="container">
+      <div class="revieuw">
         <p>vinci is awesome they helped me with a lot of difrend things</p>
         <p>-banned acount-</p>
-       </div>
-    <div class="revieuw">
-        <p>vinci software is a good company i suport it </p>
+      </div>
+      <div class="revieuw">
+        <p>vinci software is a good company i suport it</p>
         <p>amalia de vries</p>
-    </div>
-    <div class="revieuw">
+      </div>
+      <div class="revieuw">
         <p>the devs are great and make good software</p>
         <p>ben america</p>
-    </div>
-    <div class="revieuw">
+      </div>
+      <div class="revieuw">
         <p>i have a rtx 3050 and a vape</p>
         <p>bertus de boer</p>
-    </div>
-    <div class="revieuw">
-        <p>i am anti gay and anti trans</p>
+      </div>
+      <div class="revieuw">
+        <p>Joel is gay and trans</p>
         <p>jacko kramer</p>
-    </div>
-    <div class="revieuw">
+      </div>
+      <div class="revieuw">
         <p>gigdy gigdy gigdy gigdy gigdy</p>
         <p>gigdy</p>
+      </div>
     </div>
- </div>
- 
-<a href="./pages/sustemer.html">customer suport</a>
-</body>
-<script >const themeCSS = document.getElementById("theme-css");
-const themeSelect = document.getElementById("themeSelect");
 
-function loadTheme(theme) {
-    if (theme === "retro") {
+    <a href="./pages/sustemer.html">customer suport</a>
+  </body>
+  <script>
+    const themeCSS = document.getElementById("theme-css");
+    const themeSelect = document.getElementById("themeSelect");
+
+    function loadTheme(theme) {
+      if (theme === "retro") {
         themeCSS.href = "./css/retro.css";
-    } else if (theme === "v7mode") {
+      } else if (theme === "v7mode") {
         themeCSS.href = "./css/v7mode.css";
-    } else if (theme === "no") {
+      } else if (theme === "no") {
         themeCSS.href = "";
-    } else {
+      } else {
         themeCSS.href = "./css/index.css";
+      }
+
+      localStorage.setItem("theme", theme);
     }
 
-    localStorage.setItem("theme", theme);
-}
+    themeSelect.addEventListener("change", function () {
+      loadTheme(this.value);
+    });
 
-themeSelect.addEventListener("change", function () {
-    loadTheme(this.value);
-});
-
-const savedTheme = localStorage.getItem("theme");
-if (savedTheme) {
-    themeSelect.value = savedTheme;
-    loadTheme(savedTheme);
-}</script>
+    const savedTheme = localStorage.getItem("theme");
+    if (savedTheme) {
+      themeSelect.value = savedTheme;
+      loadTheme(savedTheme);
+    }
+  </script>
 </html>
