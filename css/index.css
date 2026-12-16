@@ -181,3 +181,13 @@ button {
   border-width: 1px;
   border-color: rgb(0, 0, 10);
 }
+
+.localai {
+    font-size: 16px;
+    font-weight: bold;
+    color: #009040;
+    background-color: #f8f8ff;
+    border: 1px solid #dcdcdc;
+    padding: 5px;
+    text-align: center;
+}
